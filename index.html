@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floreva — Flower Shop &amp; Gift Boutique</title>
+  <meta name="description" content="Floreva is a flower shop and gift boutique crafting fresh bouquets, flower boxes, hand bouquets, and crochet blooms for life's most meaningful moments.">
+  <meta name="theme-color" content="#FAF3EC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23FAF3EC'/%3E%3Cg fill='none' stroke='%2396474E' stroke-width='1.6'%3E%3Ccircle cx='24' cy='15' r='4.6'/%3E%3Ccircle cx='32' cy='21' r='4.6'/%3E%3Ccircle cx='29' cy='30.5' r='4.6'/%3E%3Ccircle cx='19' cy='30.5' r='4.6'/%3E%3Ccircle cx='16' cy='21' r='4.6'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='2.4' fill='%2396474E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="flower-mark" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="24" cy="14.5" r="5.2"/>
+        <circle cx="33" cy="21" r="5.2"/>
+        <circle cx="29.6" cy="31.6" r="5.2"/>
+        <circle cx="18.4" cy="31.6" r="5.2"/>
+        <circle cx="15" cy="21" r="5.2"/>
+      </g>
+      <circle cx="24" cy="24" r="2.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12h15M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M8 7h9v9"/>
+    </symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.5 8h11l1 11.5a1.5 1.5 0 0 1-1.5 1.5H7a1.5 1.5 0 0 1-1.5-1.5L6.5 8Z"/>
+      <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M5 12h14"/>
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 6.5h10.5v10.5H3zM13.5 10h3.7L21 13.4v3.6h-7.5"/>
+      <circle cx="7" cy="18.6" r="1.7"/>
+      <circle cx="17.2" cy="18.6" r="1.7"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <rect x="4" y="4" width="16" height="16" rx="4.5"/>
+      <circle cx="12" cy="12" r="3.6"/>
+      <circle cx="16.9" cy="7.1" r=".9" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.2c0-.9.3-1.5 1.6-1.5h1.3V5.1c-.6-.1-1.5-.2-2.4-.2-2.4 0-4 1.4-4 4.1V11H8v3h2.5v7h3Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.7-1.9-3.4-3.3-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.4-.6-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.2 0-.1-.1-.2-.3-.3ZM12 21.5a9.5 9.5 0 0 1-4.8-1.3L3 21.5l1.4-4.1A9.5 9.5 0 1 1 12 21.5Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.5 3.5H5A2 2 0 0 0 3 5.5C3 14 10 21 18.5 21a2 2 0 0 0 2-2v-2.5l-4.2-1.4-2 2a13.6 13.6 0 0 1-6.4-6.4l2-2L7.5 3.5Z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="m4 7 8 6 8-6"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/>
+      <circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.5"/>
+      <path d="M12 7.5V12l3 2"/>
+    </symbol>
+    <symbol id="icon-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 20.5h14M6.5 20.5v-6.2a1.8 1.8 0 0 1 1.8-1.8h7.4a1.8 1.8 0 0 1 1.8 1.8v6.2"/>
+      <path d="M6.3 16.4c1.2 1.4 2.4 1.4 3.6 0s2.4-1.4 3.6 0 2.4 1.4 3.6 0"/>
+      <path d="M9.5 12.5V9.8M12 12.5V9.2M14.5 12.5V9.8"/>
+      <circle cx="12" cy="7.7" r=".9" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 20.5s-7.5-4.6-7.5-9.6a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5-7.5 9.6-7.5 9.6Z"/>
+    </symbol>
+    <symbol id="icon-rings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9.3" cy="14.7" r="4.1"/>
+      <circle cx="14.7" cy="14.7" r="4.1"/>
+      <path d="M12 3.5 9.9 6.9h4.2L12 3.5ZM9.9 6.9 12 8.8l2.1-1.9"/>
+    </symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10l9-4 9 4-9 4-9-4Z"/>
+      <path d="M7 12.2v4c0 .9 2.2 2 5 2s5-1.1 5-2v-4"/>
+      <path d="M21 10v5"/>
+    </symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 4C9.5 5 4.5 10.5 4.5 19.5c7 0 15.5-3 15.5-15.5Z"/>
+      <path d="M8 16c2-4 6-7 10-8.5"/>
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/>
+      <path d="M18.5 15.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Floreva — home">
+        <svg class="brand-mark" aria-hidden="true"><use href="#flower-mark"/></svg>
+        <span class="brand-text">
+          <span class="brand-name">FLOREVA</span>
+          <span class="brand-tag">Flower Shop &amp; Gift Boutique</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#collections">Collections</a>
+        <a class="nav-link" href="#signature">Signature</a>
+        <a class="nav-link" href="#story">Our Story</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="btn btn-primary nav-cta" href="#contact">Order Now</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn cart-toggle" type="button" id="cartToggle" aria-label="Open cart" aria-expanded="false" aria-controls="cartDrawer">
+          <svg aria-hidden="true"><use href="#icon-bag"/></svg>
+          <span class="cart-count" id="cartCount" aria-hidden="true">0</span>
+        </button>
+        <a class="btn btn-outline btn-order" href="#contact">Order Now</a>
+        <button class="icon-btn nav-toggle" type="button" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <svg aria-hidden="true"><use href="#icon-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Flower Shop &amp; Gift Boutique</p>
+          <h1 class="hero-title">Bring Beauty to<br><em>Your&nbsp;Moments</em></h1>
+          <p class="hero-lead">Fresh flowers, crafted bouquets, and elegant arrangements for every special occasion — hand-tied in our atelier and delivered with care.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#signature">
+              Shop Now
+              <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#collections">Explore Collections</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-rating">
+              <span class="stars" aria-hidden="true">
+                <svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg>
+              </span>
+              <span><strong>4.9&nbsp;/&nbsp;5</strong> · 1,200+ happy customers</span>
+            </div>
+            <span class="divider" aria-hidden="true"></span>
+            <span class="hero-delivery">
+              <svg aria-hidden="true"><use href="#icon-truck"/></svg>
+              Same-day delivery
+            </span>
+          </div>
+        </div>
+
+        <figure class="hero-visual" data-reveal data-delay="120">
+          <div class="hero-frame">
+            <img src="Asset/hero-floral.jpg" alt="Blush lilies and garden roses arranged in a glass vase beside a pale pink gift box" width="1069" height="887" fetchpriority="high">
+          </div>
+          <div class="hero-seal" aria-hidden="true">
+            <svg class="seal-text" viewBox="0 0 140 140">
+              <defs>
+                <path id="seal-circle" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/>
+              </defs>
+              <text><textPath href="#seal-circle" textLength="320" lengthAdjust="spacing">FRESH FLOWERS • HANDCRAFTED DAILY • EST. 2015 •</textPath></text>
+            </svg>
+            <svg class="seal-flower"><use href="#flower-mark"/></svg>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Fresh Daily</span><svg><use href="#flower-mark"/></svg>
+          <span>Handcrafted Bouquets</span><svg><use href="#flower-mark"/></svg>
+          <span>Same-Day Delivery</span><svg><use href="#flower-mark"/></svg>
+          <span>Premium Blooms</span><svg><use href="#flower-mark"/></svg>
+          <span>Gift Boutique</span><svg><use href="#flower-mark"/></svg>
+        </div>
+        <div class="marquee-group">
+          <span>Fresh Daily</span><svg><use href="#flower-mark"/></svg>
+          <span>Handcrafted Bouquets</span><svg><use href="#flower-mark"/></svg>
+          <span>Same-Day Delivery</span><svg><use href="#flower-mark"/></svg>
+          <span>Premium Blooms</span><svg><use href="#flower-mark"/></svg>
+          <span>Gift Boutique</span><svg><use href="#flower-mark"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <section class="section collections" id="collections">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow eyebrow--center">Our Collections</p>
+          <h2 class="section-title">Curated for Every Occasion</h2>
+          <p class="section-sub">From garden-fresh bouquets to timeless keepsakes, each collection is composed with intention and finished by hand.</p>
+        </div>
+
+        <div class="collection-grid">
+          <a class="collection-card" href="#fresh-bouquets" data-reveal>
+            <div class="collection-media">
+              <img src="Asset/hand1.jpg" alt="Fresh bouquet of red roses and white lilies" loading="lazy" width="640" height="640">
+            </div>
+            <div class="collection-body">
+              <h3>Fresh Bouquets</h3>
+              <p>Garden roses, lilies &amp; seasonal stems</p>
+              <span class="view-link">Explore <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg></span>
+            </div>
+          </a>
+
+          <a class="collection-card" href="#flower-boxes" data-reveal data-delay="80">
+            <div class="collection-media">
+              <img src="Asset/box1.jpg" alt="Blush and cream flower box arrangement on a wooden table" loading="lazy" width="640" height="640">
+            </div>
+            <div class="collection-body">
+              <h3>Flower Boxes</h3>
+              <p>Elegant arrangements in signature boxes</p>
+              <span class="view-link">Explore <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg></span>
+            </div>
+          </a>
+
+          <a class="collection-card" href="#hand-bouquets" data-reveal data-delay="160">
+            <div class="collection-media">
+              <img src="Asset/bouqet1.jpg" alt="Romantic pink rose hand bouquet wrapped in blush paper" loading="lazy" width="640" height="640">
+            </div>
+            <div class="collection-body">
+              <h3>Hand Bouquets</h3>
+              <p>Romantic stems, wrapped to perfection</p>
+              <span class="view-link">Explore <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg></span>
+            </div>
+          </a>
+
+          <a class="collection-card" href="#crochet-blooms" data-reveal data-delay="240">
+            <div class="collection-media">
+              <img src="Asset/Crochet1.jpg" alt="Handmade crochet lily bouquet in pink wrapping" loading="lazy" width="640" height="640">
+            </div>
+            <div class="collection-body">
+              <h3>Crochet Blooms</h3>
+              <p>Handmade flowers that last forever</p>
+              <span class="view-link">Explore <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper signature" id="signature">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal>
+          <div class="section-head-copy">
+            <p class="eyebrow">Our Products</p>
+            <h2 class="section-title">Loved &amp; Most Requested</h2>
+            <p class="section-sub">Our signature arrangements, fresh from the atelier and ready to send.</p>
+          </div>
+          <a class="text-link" href="#collections">View all collections <svg aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
+        </div>
+
+        <div class="catalog-status" id="catalogStatus" role="status" aria-live="polite" hidden></div>
+
+        <div class="product-group" id="fresh-bouquets">
+          <div class="product-group-head" data-reveal>
+            <h3>Fresh Bouquets</h3>
+            <p>Garden roses, lilies &amp; seasonal stems</p>
+          </div>
+          <div class="product-grid"></div>
+        </div>
+
+        <div class="product-group" id="flower-boxes">
+          <div class="product-group-head" data-reveal>
+            <h3>Flower Boxes</h3>
+            <p>Elegant arrangements in signature boxes</p>
+          </div>
+          <div class="product-grid"></div>
+        </div>
+
+        <div class="product-group" id="hand-bouquets">
+          <div class="product-group-head" data-reveal>
+            <h3>Hand Bouquets</h3>
+            <p>Romantic stems, wrapped to perfection</p>
+          </div>
+          <div class="product-grid"></div>
+        </div>
+
+        <div class="product-group" id="crochet-blooms">
+          <div class="product-group-head" data-reveal>
+            <h3>Crochet Blooms</h3>
+            <p>Handmade flowers that last forever</p>
+          </div>
+          <div class="product-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container story-grid">
+        <div class="story-media" data-reveal>
+          <div class="story-main">
+            <img src="Asset/box3.jpg" alt="Signature blush flower box arrangement" loading="lazy" width="608" height="608">
+          </div>
+          <div class="story-secondary">
+            <img src="Asset/hand4.jpg" alt="Hand-tied bouquet of red roses wrapped in cream ribbon" loading="lazy" width="595" height="595">
+          </div>
+        </div>
+
+        <div class="story-content" data-reveal data-delay="120">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title">Blooms with a Personal Touch</h2>
+          <div class="story-text">
+            <p>Floreva began as a small atelier with a simple belief: flowers should feel personal. Every stem is selected at dawn, arranged by hand, and finished with a hand-written note.</p>
+            <p>A decade later, we still compose each bouquet as if it were for someone we love — refined in style, generous in spirit, and always made to be remembered.</p>
+          </div>
+          <p class="story-sign">— Team Floreva</p>
+
+          <div class="story-stats">
+            <div class="stat">
+              <span class="stat-num" data-count="12" data-suffix="+">12+</span>
+              <span class="stat-label">Years of craft</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="8500" data-suffix="+">8.500+</span>
+              <span class="stat-label">Bouquets delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4.9</span>
+              <span class="stat-label">Average rating</span>
+            </div>
+          </div>
+
+          <a class="btn btn-outline" href="#contact">Visit Our Boutique</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section occasions" id="occasions">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow eyebrow--center">Shop by Moment</p>
+          <h2 class="section-title">For Life's Meaningful Moments</h2>
+          <p class="section-sub">Whatever you are celebrating, we have an arrangement that says it beautifully.</p>
+        </div>
+
+        <div class="occasion-grid">
+          <a class="occasion-card" href="#signature" data-reveal>
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-cake"/></svg></span>
+            <div class="occ-info"><h3>Birthday</h3><p>Joyful blooms for a brighter day</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+          <a class="occasion-card" href="#signature" data-reveal data-delay="60">
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-heart"/></svg></span>
+            <div class="occ-info"><h3>Anniversary</h3><p>Romance, thoughtfully arranged</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+          <a class="occasion-card" href="#signature" data-reveal data-delay="120">
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-rings"/></svg></span>
+            <div class="occ-info"><h3>Wedding</h3><p>Bridal florals, made to remember</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+          <a class="occasion-card" href="#signature" data-reveal>
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-cap"/></svg></span>
+            <div class="occ-info"><h3>Graduation</h3><p>Celebrate every milestone</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+          <a class="occasion-card" href="#signature" data-reveal data-delay="60">
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-leaf"/></svg></span>
+            <div class="occ-info"><h3>Sympathy</h3><p>Comfort in quiet beauty</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+          <a class="occasion-card" href="#signature" data-reveal data-delay="120">
+            <span class="occ-icon"><svg aria-hidden="true"><use href="#icon-sparkle"/></svg></span>
+            <div class="occ-info"><h3>Just Because</h3><p>No occasion needed</p></div>
+            <svg class="occ-arrow" aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container cta-grid">
+        <div class="cta-content" data-reveal>
+          <p class="eyebrow eyebrow--light">Bespoke Service</p>
+          <h2 class="cta-title">Let us craft something unforgettable.</h2>
+          <p class="cta-text">From intimate gestures to grand celebrations, our florists are here to bring your vision to bloom.</p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="https://wa.me/6281234567890" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              Order via WhatsApp
+            </a>
+            <a class="btn btn-outline-light" href="mailto:hello@floreva.id">Book a Consultation</a>
+          </div>
+        </div>
+        <div class="cta-media" data-reveal data-delay="120">
+          <img src="Asset/hand3.jpg" alt="Hand-tied pastel rose bouquet with silk ribbon" loading="lazy" width="608" height="608">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="#home" aria-label="Floreva — home">
+            <svg class="brand-mark" aria-hidden="true"><use href="#flower-mark"/></svg>
+            <span class="brand-text">
+              <span class="brand-name">FLOREVA</span>
+              <span class="brand-tag">Flower Shop &amp; Gift Boutique</span>
+            </span>
+          </a>
+          <p class="footer-about">A flower shop and gift boutique crafting elegant arrangements for life's most meaningful moments.</p>
+          <div class="socials">
+            <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg aria-hidden="true"><use href="#icon-instagram"/></svg>
+            </a>
+            <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg aria-hidden="true"><use href="#icon-facebook"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#fresh-bouquets">Fresh Bouquets</a></li>
+            <li><a href="#flower-boxes">Flower Boxes</a></li>
+            <li><a href="#hand-bouquets">Hand Bouquets</a></li>
+            <li><a href="#crochet-blooms">Crochet Blooms</a></li>
+            <li><a href="#contact">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#signature">Signature Arrangements</a></li>
+            <li><a href="#occasions">Occasions</a></li>
+            <li><a href="#contact">Delivery &amp; Care</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--visit">
+          <h4>Visit Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg aria-hidden="true"><use href="#icon-pin"/></svg>
+              <span>Jl. Senopati No. 24, Kebayoran Baru,<br>Jakarta Selatan 12190</span>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#icon-clock"/></svg>
+              <span>Mon – Sat · 09.00 – 20.00<br>Sun · 10.00 – 18.00</span>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812 3456 7890</a>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#icon-mail"/></svg>
+              <a href="mailto:hello@floreva.id">hello@floreva.id</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Floreva. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Shipping &amp; Returns</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="Chat with Floreva on WhatsApp">
+    <svg aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+  </a>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <header class="cart-head">
+      <h2 id="cartTitle">Your Cart <span class="cart-head-count" id="cartHeadCount">(0)</span></h2>
+      <button class="icon-btn" type="button" id="cartClose" aria-label="Close cart">
+        <svg aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+    </header>
+    <div class="cart-items" id="cartItems"></div>
+    <footer class="cart-foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">Rp 0</strong>
+      </div>
+      <p class="cart-note">Your order will be confirmed instantly.</p>
+      <p class="cart-error" id="cartError" role="alert" hidden></p>
+      <div class="cart-result" id="cartResult" hidden aria-live="polite"></div>
+      <button class="btn btn-primary cart-checkout" type="button" id="cartCheckout">Proceed to Checkout</button>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg aria-hidden="true"><use href="#flower-mark"/></svg>
+    <span id="toastMessage"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+name: floreva
+
+x-shard-environment: &shard-environment
+  POSTGRES_DB: floreva
+  POSTGRES_USER: floreva
+  POSTGRES_PASSWORD: floreva
+
+x-shard-healthcheck: &shard-healthcheck
+  test: ["CMD-SHELL", "pg_isready -U floreva -d floreva"]
+  interval: 5s
+  timeout: 3s
+  retries: 10
+
+x-shard-dependencies: &shard-dependencies
+  shard1:
+    condition: service_healthy
+  shard2:
+    condition: service_healthy
+  shard3:
+    condition: service_healthy
+
+x-api-environment: &api-environment
+  SHARD_COUNT: ${SHARD_COUNT:-3}
+  SHARD1_HOST: shard1
+  SHARD2_HOST: shard2
+  SHARD3_HOST: shard3
+  PGUSER: floreva
+  PGPASSWORD: floreva
+  PGDATABASE: floreva
+  PORT: 3000
+
+services:
+  shard1:
+    image: postgres:16-alpine
+    container_name: floreva-shard1
+    environment: *shard-environment
+    volumes:
+      - shard1_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck: *shard-healthcheck
+    networks:
+      - floreva-net
+
+  shard2:
+    image: postgres:16-alpine
+    container_name: floreva-shard2
+    environment: *shard-environment
+    volumes:
+      - shard2_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck: *shard-healthcheck
+    networks:
+      - floreva-net
+
+  shard3:
+    image: postgres:16-alpine
+    container_name: floreva-shard3
+    environment: *shard-environment
+    volumes:
+      - shard3_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck: *shard-healthcheck
+    networks:
+      - floreva-net
+
+  api:
+    build: .
+    container_name: floreva-api
+    command: ["node", "server/index.js"]
+    ports:
+      - "3000:3000"
+    environment: *api-environment
+    depends_on: *shard-dependencies
+    networks:
+      - floreva-net
+
+  seed:
+    build: .
+    profiles: ["tools"]
+    command: ["node", "scripts/seed.js"]
+    environment: *api-environment
+    depends_on: *shard-dependencies
+    networks:
+      - floreva-net
+
+volumes:
+  shard1_data:
+  shard2_data:
+  shard3_data:
+
+networks:
+  floreva-net:
+    driver: bridge
